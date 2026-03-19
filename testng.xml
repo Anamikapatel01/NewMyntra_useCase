@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="Myntra3Suite">
+
+ <parameter name="browser" value="chrome"/>
+ 
+  <test  name="Myntra3Test">
+  
+  
+    <classes>
+     
+      <class name="tests.TestClass"/> 
+      <class name="tests.NegativeTestClass"/>
+      
+    </classes>
+    
+  </test> 
+  
+</suite> 

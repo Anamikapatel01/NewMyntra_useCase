@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="5" passed="5" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-03-18T14:37:09 IST" name="Myntra3Suite" finished-at="2026-03-18T14:38:40 IST" duration-ms="91509">
+    <groups>
+    </groups>
+    <test started-at="2026-03-18T14:37:09 IST" name="Myntra3Test" finished-at="2026-03-18T14:38:40 IST" duration-ms="91509">
+      <class name="tests.NegativeTestClass">
+        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:tests.NegativeTestClass@73a1e9a9]" started-at="2026-03-18T14:38:07 IST" name="setup" finished-at="2026-03-18T14:38:20 IST" duration-ms="12280" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="invalidSearchTest()[pri:1, instance:tests.NegativeTestClass@73a1e9a9]" started-at="2026-03-18T14:38:20 IST" name="invalidSearchTest" finished-at="2026-03-18T14:38:23 IST" duration-ms="3306" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- invalidSearchTest -->
+        <test-method signature="emptySearchTest()[pri:2, instance:tests.NegativeTestClass@73a1e9a9]" started-at="2026-03-18T14:38:23 IST" name="emptySearchTest" finished-at="2026-03-18T14:38:23 IST" duration-ms="191" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- emptySearchTest -->
+        <test-method signature="addToCartWithoutSizeTest()[pri:3, instance:tests.NegativeTestClass@73a1e9a9]" started-at="2026-03-18T14:38:23 IST" name="addToCartWithoutSizeTest" finished-at="2026-03-18T14:38:30 IST" duration-ms="6758" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addToCartWithoutSizeTest -->
+        <test-method signature="invalidQuantityTest()[pri:4, instance:tests.NegativeTestClass@73a1e9a9]" started-at="2026-03-18T14:38:30 IST" name="invalidQuantityTest" finished-at="2026-03-18T14:38:40 IST" duration-ms="10052" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- invalidQuantityTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.NegativeTestClass@73a1e9a9]" started-at="2026-03-18T14:38:40 IST" name="tearDown" finished-at="2026-03-18T14:38:40 IST" duration-ms="455" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.NegativeTestClass -->
+      <class name="tests.TestClass">
+        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:tests.TestClass@55141def]" started-at="2026-03-18T14:37:09 IST" name="setup" finished-at="2026-03-18T14:37:43 IST" duration-ms="34458" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="addProductToCartTest()[pri:0, instance:tests.TestClass@55141def]" started-at="2026-03-18T14:37:43 IST" name="addProductToCartTest" finished-at="2026-03-18T14:38:07 IST" duration-ms="23554" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addProductToCartTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.TestClass@55141def]" started-at="2026-03-18T14:38:07 IST" name="tearDown" finished-at="2026-03-18T14:38:07 IST" duration-ms="411" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.TestClass -->
+    </test> <!-- Myntra3Test -->
+  </suite> <!-- Myntra3Suite -->
+</testng-results>
